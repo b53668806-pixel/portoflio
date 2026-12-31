@@ -3,7 +3,8 @@ export const email = import.meta.env.VITE_EMAIL || "b53668806@gmail.com",
   telegram = import.meta.env.VITE_TELEGRAM || "https://t.me/Bilol_5515";
 export const names = {
   "ride-bike": "Ridecore",
-  kosmetika: "Nafis Beauty",
+  "Nafis-": "Nafis Beauty",
+  kosmetika: "Nafis Beauty Classic",
   moshina: "Mercedes-Benz",
   "bogcha--": "Bilol Kids",
   67676767: "Cyberpulse",

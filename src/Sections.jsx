@@ -142,7 +142,7 @@ function Cover({ p }) {
 }
 const colors = ["#29170f", "#593f39", "#24272a", "#1b2635"];
 function Gallery({ projects, t }) {
-  const rows = ["ride-bike", "kosmetika", "moshina", "bogcha--"]
+  const rows = ["ride-bike", "Nafis-", "moshina", "bogcha--"]
     .map((name) => projects.find((p) => p.name === name))
     .filter(Boolean);
   for (const p of projects)

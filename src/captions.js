@@ -4,6 +4,11 @@ const captions = {
     "Интерактивная презентация питбайков. Прокрутите семь сцен или пропустите вступление и перейдите к моделям.",
     "Pitbayklarning interaktiv taqdimoti. Yetti sahna bo‘ylab harakatlaning yoki to‘g‘ridan to‘g‘ri modellarga o‘ting.",
   ],
+  "Nafis-": [
+    "A beauty store built with React and Three.js. Rotate each product in 3D, find a formula with the quiz and save your favourites.",
+    "Магазин косметики на React и Three.js. Рассмотрите флаконы в 3D, подберите уход с помощью теста и сохраните понравившиеся средства.",
+    "React va Three.js asosida yaratilgan kosmetika do‘koni. Mahsulotlarni 3D formatda aylantiring, test orqali parvarish vositasini tanlang va sevimlilarga saqlang.",
+  ],
   kosmetika: [
     "A beauty storefront in Uzbek, with product categories, a skin quiz and a shopping cart.",
     "Магазин косметики на узбекском языке с каталогом, тестом для подбора ухода и корзиной.",
