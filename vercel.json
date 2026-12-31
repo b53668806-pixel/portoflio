@@ -1,4 +1,7 @@
 {
+  "functions": {
+    "api/repos.js": { "includeFiles": "public/projects.json" }
+  },
   "rewrites": [
     { "source": "/((?!api/|.*\\.).*)", "destination": "/index.html" }
   ],

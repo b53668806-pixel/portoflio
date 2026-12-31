@@ -1,5 +1,10 @@
 import { readFileSync } from "node:fs";
-const seed = JSON.parse(readFileSync("public/projects.json", "utf8"));
+let seed = [];
+try {
+  seed = JSON.parse(readFileSync("public/projects.json", "utf8"));
+} catch {
+  console.warn("Local repository snapshot unavailable, loading from GitHub.");
+}
 const user = "b53668806-pixel";
 let cached,
   expiry = 0,
