@@ -1,0 +1,9 @@
+node_modules
+dist
+.env*
+.vercel
+.playwright-cli
+output
+*.log
+
+eeea6046cd0dea0a5eca3951430d4632.jpg
